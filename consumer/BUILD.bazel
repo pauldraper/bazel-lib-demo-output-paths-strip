@@ -1,0 +1,4 @@
+alias(
+    name = "dir",
+    actual = "@dep//:dir",
+)
